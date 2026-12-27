@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T10:39+09:00",
+ "at": "2026-12-27T10:00+09:00",
  "items": [
   {
    "g": "국내",
@@ -18,30 +18,37 @@
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
-   "d": "2026-12-25"
+   "t": "[단독] 24일 해킹당한 연세대, 다크웹 피해 명단에 등장…옵소프트 “420GB 데이터 탈취” 주장",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210515",
+   "d": "2026-12-27"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
-   "d": "2026-12-25"
+   "t": "SANS 전문가가 전망한 2027년 사이버보안 7대 변화…“AI 해킹 속도에 맞춰 방어체계 재설계해야”",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210511",
+   "d": "2026-12-26"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
-   "d": "2026-12-25"
+   "t": "캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인프라 침투 경고",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210510",
+   "d": "2026-12-26"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210493",
-   "d": "2026-12-25"
+   "t": "카시오, 상품 후기 위탁사 침해로 고객정보 135만여 건 유출 가능성…일본·미국·영국 온라인몰 영향",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210509",
+   "d": "2026-12-26"
+  },
+  {
+   "g": "해외",
+   "s": "The Hacker News",
+   "t": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "d": "2026-12-26"
   },
   {
    "g": "해외",
@@ -55,13 +62,6 @@
    "s": "The Hacker News",
    "t": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
    "u": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "d": "2026-12-26"
-  },
-  {
-   "g": "해외",
-   "s": "The Hacker News",
-   "t": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "u": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
    "d": "2026-12-26"
   },
   {

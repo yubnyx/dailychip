@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T10:00+09:00",
+ "at": "2026-12-28T10:36+09:00",
  "items": [
   {
    "g": "국내",
@@ -18,30 +18,30 @@
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "[단독] 24일 해킹당한 연세대, 다크웹 피해 명단에 등장…옵소프트 “420GB 데이터 탈취” 주장",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210515",
-   "d": "2026-12-27"
+   "t": "금융보안원, 침해사고 조사 2개 팀으로 확대…금융권 위협 대응·보안평가 분리",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210543",
+   "d": "2026-12-28"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "SANS 전문가가 전망한 2027년 사이버보안 7대 변화…“AI 해킹 속도에 맞춰 방어체계 재설계해야”",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210511",
-   "d": "2026-12-26"
+   "t": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210539",
+   "d": "2026-12-28"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인프라 침투 경고",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210510",
-   "d": "2026-12-26"
+   "t": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+   "d": "2026-12-28"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "카시오, 상품 후기 위탁사 침해로 고객정보 135만여 건 유출 가능성…일본·미국·영국 온라인몰 영향",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210509",
-   "d": "2026-12-26"
+   "t": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
+   "d": "2026-12-28"
   },
   {
    "g": "해외",
@@ -69,13 +69,6 @@
    "s": "Dark Reading",
    "t": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
    "u": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-   "d": "2026-12-24"
-  },
-  {
-   "g": "해외",
-   "s": "Dark Reading",
-   "t": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
    "d": "2026-12-24"
   },
   {

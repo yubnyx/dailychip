@@ -1,6 +1,13 @@
 {
- "at": "2026-12-29T12:57+09:00",
+ "at": "2026-12-30T11:09+09:00",
  "items": [
+  {
+   "g": "국내",
+   "s": "보호나라",
+   "t": "Webmin 제품 보안 업데이트 권고",
+   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73347",
+   "d": "2026-12-29"
+  },
   {
    "g": "국내",
    "s": "보호나라",
@@ -10,58 +17,51 @@
   },
   {
    "g": "국내",
-   "s": "보호나라",
-   "t": "연말연시·설 연휴 기간 사이버공격 대비 주의사항",
-   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345",
-   "d": "2026-12-24"
+   "s": "데일리시큐",
+   "t": "네오위즈 피망 해킹…클라우드 접근 키 악용해 개인정보 유출, 탈퇴회원도 포함 가능성",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210594",
+   "d": "2026-12-30"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "국정원, 2027년 5대 사이버위협 전망…‘자율해킹 AI’ 확산·대규모 연쇄 피해 경고",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210580",
+   "t": "[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210592",
+   "d": "2026-12-30"
+  },
+  {
+   "g": "국내",
+   "s": "데일리시큐",
+   "t": "법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210591",
    "d": "2026-12-29"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210579",
-   "d": "2026-12-29"
-  },
-  {
-   "g": "국내",
-   "s": "데일리시큐",
-   "t": "금융보안원, 금융권 AI 서비스 23개 보안 점검…AI 에이전트 공격 대응 강화",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210577",
-   "d": "2026-12-29"
-  },
-  {
-   "g": "국내",
-   "s": "데일리시큐",
-   "t": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210575",
+   "t": "글로우픽, 기존 해킹과 별개로 8만3858명 개인정보 추가 유출…2021년부터 외부 수집 확인",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210590",
    "d": "2026-12-29"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-   "u": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-   "d": "2026-12-29"
+   "t": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "u": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "d": "2026-12-30"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-   "u": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-   "d": "2026-12-29"
+   "t": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "u": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "d": "2026-12-30"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-   "u": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "t": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "u": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
    "d": "2026-12-29"
   },
   {
@@ -74,16 +74,16 @@
   {
    "g": "실제 공격에 쓰인 취약점",
    "s": "CISA",
-   "t": "SonicWall SMA1000 Appliances (CVE-2026-152654)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-   "d": "2026-12-28"
+   "t": "Validator Nu.Validator (CVE-2026-161211)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "d": "2026-12-29"
   },
   {
    "g": "실제 공격에 쓰인 취약점",
    "s": "CISA",
-   "t": "Six Apart Movable Type (CVE-2026-139968)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
-   "d": "2026-12-28"
+   "t": "pluginsGLPI GenericObject (CVE-2026-52728)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "d": "2026-12-29"
   }
  ]
 }

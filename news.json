@@ -1,67 +1,67 @@
 {
- "at": "2026-12-31T10:54+09:00",
+ "at": "2027-01-01T11:04+09:00",
  "items": [
   {
    "g": "국내",
    "s": "보호나라",
-   "t": "PgBouncer 제품 보안 업데이트 권고",
-   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73351",
-   "d": "2026-12-30"
+   "t": "Linux 제품 보안 업데이트 권고",
+   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73356",
+   "d": "2026-12-31"
   },
   {
    "g": "국내",
    "s": "보호나라",
-   "t": "Webmin 제품 보안 업데이트 권고",
-   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73347",
-   "d": "2026-12-29"
-  },
-  {
-   "g": "국내",
-   "s": "데일리시큐",
-   "t": "아이폰 정보탈취 악성코드 ‘P7’, 나이키·페이스북 로고에 공격 서버 주소 숨겨",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210631",
+   "t": "Glibc 제품 보안 업데이트 권고",
+   "u": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73355",
    "d": "2026-12-31"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "출입국 시스템 해킹으로 개인정보 39만8,000건 유출 추정…법무부, 320억 원 투입해 전면 재구축",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210628",
-   "d": "2026-12-31"
+   "t": "개발·배포 서버 해킹이 클라우드와 운영 서버 침해로 확산…KISA, 인증정보 탈취 공격 대응 방안 공개",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210645",
+   "d": "2027-01-01"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210627",
-   "d": "2026-12-31"
+   "t": "정상적인 윈도우 기능 악용해 업무 서버 장악…KISA, DLL 기반 해킹 공격 대응 방안 공개",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210644",
+   "d": "2027-01-01"
   },
   {
    "g": "국내",
    "s": "데일리시큐",
-   "t": "개인정보보호 인증 받은 RISS도 해킹…공공기관 개인정보 보호수준 평가 실효성 주목",
-   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210626",
+   "t": "구글 이어 앤트로픽도 해킹 표적…CEO “AI 개발 늦추더라도 보안 강화”",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210643",
+   "d": "2027-01-01"
+  },
+  {
+   "g": "국내",
+   "s": "데일리시큐",
+   "t": "VMware vCenter 취약점 실제 해킹에 악용…가상화 관리 서버 장악 위험",
+   "u": "https://www.dailysecu.com/news/articleView.html?idxno=210642",
+   "d": "2027-01-01"
+  },
+  {
+   "g": "해외",
+   "s": "The Hacker News",
+   "t": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "u": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "d": "2027-01-01"
+  },
+  {
+   "g": "해외",
+   "s": "The Hacker News",
+   "t": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "u": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
    "d": "2026-12-31"
   },
   {
    "g": "해외",
    "s": "The Hacker News",
-   "t": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-   "u": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-   "d": "2026-12-31"
-  },
-  {
-   "g": "해외",
-   "s": "The Hacker News",
-   "t": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-   "u": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-   "d": "2026-12-31"
-  },
-  {
-   "g": "해외",
-   "s": "The Hacker News",
-   "t": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-   "u": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "t": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "u": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
    "d": "2026-12-31"
   },
   {
@@ -74,15 +74,15 @@
   {
    "g": "실제 공격에 쓰인 취약점",
    "s": "CISA",
-   "t": "Trellix HX Console (CVE-2026-107105)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
-   "d": "2026-12-30"
+   "t": "Halo Service Solutions HaloPSA (CVE-2026-160777)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "d": "2026-12-31"
   },
   {
    "g": "실제 공격에 쓰인 취약점",
    "s": "CISA",
-   "t": "Broadcom VMware vCenter (CVE-2026-149566)",
-   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "t": "Trellix HX Console (CVE-2026-107105)",
+   "u": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
    "d": "2026-12-30"
   }
  ]
